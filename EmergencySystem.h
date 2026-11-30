@@ -545,6 +545,7 @@ public:
     int  queueSize() const { return triage.size(); }
     bool isHouse(int v) const { return city.isValid(v) && city.getType(v) == NT_HOUSE; }
     Graph& cityGraph() { return city; }
+<<<<<<< HEAD
 
     // ---- accessors used by the desktop GUI (gui_main.cpp)
     int        hospitalCount() const { return hospCount; }
@@ -555,6 +556,8 @@ public:
     const std::string& nodeName(int v) const { return city.getName(v); }
     int        nodeType(int v) const { return city.getType(v); }
     bool       queuedPatient(int id, Patient& out) const { return triage.search(id, out); }
+=======
+>>>>>>> 9ed872a38b28ccfdda850cd9ab6ff54eb5b9510f
 };
 
 #endif
